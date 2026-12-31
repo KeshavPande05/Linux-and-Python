@@ -1,7 +1,6 @@
-# Question 3
+
 # Write a script to check if a given number, N, is prime or not.
 
-# Answer from the notebook
 def is_prime(N):
     if N <= 1:
         return False
