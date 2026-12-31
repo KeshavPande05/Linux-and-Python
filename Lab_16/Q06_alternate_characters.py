@@ -1,7 +1,6 @@
 # Question 6
 # Write print alternate characters of a string, S
 
-# Answer from the notebook
 s = input("Enter the String")
 
 for i in range(len(s)):
