@@ -1,7 +1,6 @@
-# Question 1
+
 # Write a script to convert the binary number B into decimal.
 
-# Answer from the notebook
 B = input("Enter the binary number: ").strip()
 
 decimal = 0
