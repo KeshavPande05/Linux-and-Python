@@ -1,7 +1,6 @@
 # Question 15
 # Write a program to extract words from a string list, L whose first character is k.
 
-# Answer from the notebook
 list = ["Hello","Hi","Humpty","Devil"]
 letter = "H"
 filtered = []
