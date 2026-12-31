@@ -1,8 +1,6 @@
 # Question 9
 # Write a script to check if two strings are anagrams of each other.
-# For example, listen and silent are anagrams, gram and arm are not anagrams.
 
-# Answer from the notebook
 def is_anagram(a, b):
     a_clean = list(a.replace(" ", "").lower())
     b_clean = list(b.replace(" ", "").lower())
