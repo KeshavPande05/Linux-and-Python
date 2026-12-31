@@ -1,7 +1,6 @@
 # Question 12
 # Write a program to subtract two matrices, m1 and m2, using a list of lists.
 
-# Answer from the notebook
 a = [[1,2,3],[4,5,6]]
 b = [[7,8,9],[10,11,12]]
 
